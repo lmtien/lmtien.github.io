@@ -1,0 +1,2 @@
+amount.txt: 9900
+No credits.db yet

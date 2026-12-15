@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" width="1100" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">Which amount survives a worker restart?</title>
+  <desc id="desc">The first worker reads $25. While the worker is offline, the file changes to $99 and Temporal records approval. A new worker replays the history and uses the recorded $25.</desc>
+  <defs>
+    <pattern id="stripes" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <path d="M1 0V12" stroke="#ffc875" stroke-opacity=".08" stroke-width="3"/>
+    </pattern>
+    <style>
+      svg { font-family: system-ui, sans-serif; fill: #f5f8ff; }
+      .label { font-size: 18px; font-weight: 700; letter-spacing: 2px; fill: #a8c8ff; }
+      .amount { font-size: 52px; font-weight: 700; }
+      .note { font-size: 23px; fill: #cbd9eb; }
+      .event { font-size: 22px; font-family: monospace; fill: #7fe8cc; }
+    </style>
+  </defs>
+  <rect width="1100" height="480" rx="22" fill="#101d33"/>
+  <rect x="370" y="24" width="360" height="274" rx="18" fill="url(#stripes)"/>
+  <g text-anchor="middle">
+    <text class="label" x="190" y="69">FIRST WORKER</text>
+    <text class="label" x="550" y="69" style="fill:#ffcf8e">WORKER OFFLINE</text>
+    <text class="label" x="910" y="69">NEW WORKER</text>
+    <g class="amount">
+      <text x="190" y="150">$25</text>
+      <text x="550" y="150" style="fill:#ffcf8e">$99</text>
+      <text x="910" y="150" style="fill:#7fe8cc">$25</text>
+    </g>
+    <g class="note">
+      <text x="190" y="197">Read from file</text>
+      <text x="550" y="197">File changed</text>
+      <text x="910" y="197">Saved to SQLite</text>
+    </g>
+    <g stroke="#7fe8cc" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M190 222V306m-8-11 8 11 8-11M910 308V224m-8 11 8-11 8 11"/>
+      <path d="M550 257V306m-8-11 8 11 8-11"/>
+      <path d="M65 327H1035m-13-9 13 9-13 9"/>
+      <g fill="#101d33" stroke-width="5">
+        <circle cx="190" cy="327" r="9"/>
+        <circle cx="550" cy="327" r="9"/>
+        <circle cx="910" cy="327" r="9"/>
+      </g>
+    </g>
+    <text x="550" y="242" font-size="21" font-weight="600">I send approval</text>
+    <g class="event">
+      <text x="190" y="378">result = 2500</text>
+      <text x="550" y="378">signal = approve</text>
+      <text x="910" y="378">replay → 2500</text>
+    </g>
+    <text class="label" x="550" y="445">TEMPORAL EVENT HISTORY  ·  CREDIT-73</text>
+  </g>
+</svg>

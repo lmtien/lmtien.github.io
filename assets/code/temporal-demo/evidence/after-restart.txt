@@ -1,0 +1,2 @@
+amount.txt: 9900
+credit-73 2500

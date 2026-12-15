@@ -1,0 +1,3 @@
+Listening on credits
+post_credit: attempt=1 inserted=1
+post_credit: attempt=2 inserted=0
