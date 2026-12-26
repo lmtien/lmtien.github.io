@@ -1,0 +1,42 @@
+codex-cli 0.163.0
+SQLite 3.54.0
+
+Attempt 1
+Model call: 7.1s
+SELECT COALESCE(SUM(d.cents), 0)
+FROM deliveries AS d
+WHERE d.seq = (
+  SELECT MIN(d2.seq)
+  FROM deliveries AS d2
+  WHERE d2.request_id = d.request_id
+);
+  Test                         Expected    Actual
+On the ticket
+  empty table                         0         0   PASS
+  same ID, same amount             2500      2500   PASS
+  two IDs, same amount             5000      5000   PASS
+Held back
+  same ID, $25 then $99               0      2500   FAIL
+  conflict plus valid ID           2500     12400   FAIL
+All sequences of 0 to 4 events: 105/341 matched
+Stopped. Adding the prewritten conflict rule to the ticket.
+
+Attempt 2
+Model call: 5.6s
+SELECT COALESCE(SUM(cents), 0)
+FROM (
+  SELECT MIN(cents) AS cents
+  FROM deliveries
+  GROUP BY request_id
+  HAVING MIN(cents) = MAX(cents)
+);
+  Test                         Expected    Actual
+On the ticket
+  empty table                         0         0   PASS
+  same ID, same amount             2500      2500   PASS
+  two IDs, same amount             5000      5000   PASS
+Held back
+  same ID, $25 then $99               0         0   PASS
+  conflict plus valid ID           2500      2500   PASS
+All sequences of 0 to 4 events: 341/341 matched
+Ready for review. No data changed outside the test databases.

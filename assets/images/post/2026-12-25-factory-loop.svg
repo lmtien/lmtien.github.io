@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 486" role="img" aria-labelledby="title desc">
+  <title id="title">Where the model runs</title>
+  <desc id="desc">Python sends a ticket to Codex. A Python checker tests the returned SQL in SQLite. On failure it adds a prewritten policy once. Success routes to review. A second failure stops the run.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#a3bedb"/>
+    </marker>
+    <style>
+      text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#eef5fe}
+      .heading{font-size:29px;font-weight:650}
+      .detail{font-size:24px;fill:#afc6db}
+      .small{font-weight:650;font-size:20px;letter-spacing:1px}
+      .link{fill:none;stroke:#a3bedb;stroke-width:3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1024" height="486" rx="22" fill="#101b2b"/>
+  <text x="42" y="59" font-size="36" font-weight="700">What my Python script did</text>
+  <rect x="42" y="101" width="235" height="135" rx="14" fill="#192c43" stroke="#56728b" stroke-width="2"/>
+  <rect x="353" y="101" width="254" height="135" rx="14" fill="#282343" stroke="#a997eb" stroke-width="2"/>
+  <rect x="683" y="101" width="299" height="135" rx="14" fill="#192c43" stroke="#56728b" stroke-width="2"/>
+  <g text-anchor="middle">
+    <text class="heading" x="159" y="158">Ticket</text>
+    <text class="detail" x="159" y="198">3 examples</text>
+    <text class="heading" x="480" y="158" style="fill:#cebfff">Codex CLI</text>
+    <text class="detail" x="480" y="198">Write one query</text>
+    <text class="heading" x="832" y="158">SQLite + Python</text>
+    <text class="detail" x="832" y="198">Compare totals</text>
+  </g>
+  <path class="link" d="M277 168H342"/>
+  <path class="link" d="M607 168H672"/>
+  <path class="link" d="M832 236V335"/>
+  <path class="link" d="M734 236V291H480V247"/>
+  <text class="small" x="607" y="277" text-anchor="middle" style="fill:#ffc477">FIRST FAILURE</text>
+  <text class="small" x="855" y="298" style="fill:#60e0ca">PASS</text>
+  <path d="M46 289H377" stroke="#be915b" stroke-width="3"/>
+  <text class="heading" x="44" y="342" style="fill:#ffc477">Retry once</text>
+  <text class="detail" x="44" y="383">Add the conflict rule I wrote in advance.</text>
+  <text class="detail" x="44" y="421">If it fails again, stop.</text>
+  <rect x="683" y="346" width="299" height="99" rx="14" fill="#102e34" stroke="#418f88" stroke-width="2"/>
+  <text x="832" y="406" class="heading" style="fill:#60e0ca" text-anchor="middle">Human review</text>
+</svg>

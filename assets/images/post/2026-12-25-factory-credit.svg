@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 526" role="img" aria-labelledby="title desc">
+  <title id="title">Which credits count?</title>
+  <desc id="desc">For four deliveries, taking the first amount for each request gives $124. Excluding the one disputed request leaves $25.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#293747"/>
+    </pattern>
+    <style>
+      text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#f1f5fb}
+      .mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:28px}
+      .tag{fill:#a5bbd2;font-size:20px;letter-spacing:1.6px;font-weight:600}
+      .amber{fill:#ffc477}.green{fill:#60e0ca}.muted{fill:#99acc2}
+    </style>
+  </defs>
+  <rect width="1024" height="526" rx="24" fill="#101b2b"/>
+  <rect width="1024" height="526" rx="24" fill="url(#dots)"/>
+  <text x="46" y="68" font-size="43" font-weight="700">How much credit should count?</text>
+  <rect x="44" y="109" width="450" height="368" rx="14" fill="#17283b" stroke="#415469" stroke-width="2"/>
+  <g class="tag">
+    <text x="74" y="156">SEQ</text>
+    <text x="165" y="156">REQUEST</text>
+    <text x="462" y="156" text-anchor="end">AMOUNT</text>
+  </g>
+  <path d="M45 184H493M45 257H493M45 330H493M45 403H493" stroke="#334659" stroke-width="2"/>
+  <g class="mono">
+    <text x="81" y="231" class="muted">1</text><text x="164" y="231" class="amber">credit-73</text><text x="460" y="231" text-anchor="end">$99</text>
+    <text x="81" y="304" class="muted">2</text><text x="164" y="304" class="green">credit-74</text><text x="460" y="304" text-anchor="end">$25</text>
+    <text x="81" y="377" class="muted">3</text><text x="164" y="377" class="amber">credit-73</text><text x="460" y="377" text-anchor="end">$25</text>
+    <text x="81" y="450" class="muted">4</text><text x="164" y="450" class="amber">credit-73</text><text x="460" y="450" text-anchor="end">$99</text>
+  </g>
+  <path d="M494 293H542V192H579M542 293V394H579" fill="none" stroke="#859fb8" stroke-width="3"/>
+  <path d="M577 184l14 8-14 8zM577 386l14 8-14 8z" fill="#859fb8"/>
+  <rect x="600" y="109" width="380" height="166" rx="16" fill="#2a2830" stroke="#ad7e4d" stroke-width="2"/>
+  <rect x="600" y="311" width="380" height="166" rx="16" fill="#102e34" stroke="#418f88" stroke-width="2"/>
+  <text x="628" y="158" font-size="28" font-weight="600">First delivery wins</text>
+  <text x="628" y="235" font-size="62" font-weight="700" class="amber">$124</text>
+  <text x="951" y="229" font-size="26" text-anchor="end" class="amber">$99 + $25</text>
+  <text x="628" y="360" font-size="28" font-weight="600">Hold disputed IDs</text>
+  <text x="628" y="437" font-size="62" font-weight="700" class="green">$25</text>
+  <text x="951" y="431" font-size="26" text-anchor="end" class="green">credit-74 only</text>
+</svg>

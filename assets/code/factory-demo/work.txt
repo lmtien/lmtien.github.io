@@ -1,0 +1,9 @@
+SQLite 3.54.0
+Approximate VM instructions in thousands
+  Rows  Index on request_id      First SQL   Second SQL
+  1000  no                           2,019           27
+  1000  yes                             22           21
+  2000  no                           8,038           54
+  2000  yes                             44           42
+  4000  no                          32,076          108
+  4000  yes                             88           84

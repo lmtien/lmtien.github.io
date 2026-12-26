@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 448" role="img" aria-labelledby="title desc">
+  <title id="title">Three checks before migrating a store</title>
+  <desc id="desc">A lookup for credit-73 gives $25 in store A and $99 in store B. Store A must not see credit-74, which belongs only to B.</desc>
+  <defs>
+    <style>
+      text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#eff6ff;font-size:28px}
+      .head{fill:#a7bcd5;font-size:20px;letter-spacing:1.7px;font-weight:600}
+      .code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:27px}
+      .pass{fill:#59e0c4;font-weight:650}
+      .a{fill:#a0caff;font-weight:600}
+      .b{fill:#d0c3ff;font-weight:600}
+    </style>
+    <path id="arrow" d="M0 0H60m-10-10 10 10-10 10" stroke="#7994ab" stroke-width="3" fill="none"/>
+  </defs>
+  <rect width="1024" height="448" rx="24" fill="#101b2b"/>
+  <text x="48" y="62" font-weight="700" style="font-size:38px">Can one store see another store’s credit?</text>
+  <text class="head" x="48" y="121">SIGNED IN</text>
+  <text class="head" x="331" y="121">REQUEST</text>
+  <text class="head" x="690" y="121">EXPECTED RESULT</text>
+  <g fill="#192c43">
+    <rect x="48" y="149" width="157" height="64" rx="10"/>
+    <rect x="48" y="329" width="157" height="64" rx="10"/>
+    <rect x="48" y="239" width="157" height="64" rx="10" fill="#2b2847"/>
+  </g>
+  <text x="126" y="191" text-anchor="middle" class="a">Store A</text>
+  <text x="126" y="281" text-anchor="middle" class="b">Store B</text>
+  <text x="126" y="371" text-anchor="middle" class="a">Store A</text>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#arrow" x="237" y="181"/><use xlink:href="#arrow" x="582" y="181"/>
+    <use xlink:href="#arrow" x="237" y="271"/><use xlink:href="#arrow" x="582" y="271"/>
+    <use xlink:href="#arrow" x="237" y="361"/><use xlink:href="#arrow" x="582" y="361"/>
+  </g>
+  <text x="331" y="191" class="code">credit-73</text>
+  <text x="331" y="281" class="code">credit-73</text>
+  <text x="331" y="371" class="code">credit-74</text>
+  <text x="690" y="191" class="pass">$25 <tspan class="a">from A</tspan></text>
+  <text x="690" y="281" class="pass">$99 <tspan class="b">from B</tspan></text>
+  <text x="690" y="358" style="fill:#ffc477;font-weight:650">No match</text>
+  <text x="690" y="391" style="fill:#b5cce1;font-size:23px">Only B has credit-74.</text>
+</svg>
